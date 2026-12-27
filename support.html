@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support | Safe Bulk Catalog Changes</title>
+  <meta name="description" content="Support and troubleshooting for Safe Bulk Catalog Changes: email support, common questions, and the verified rollback workflow.">
+  <meta property="og:title" content="Support | Safe Bulk Catalog Changes">
+  <meta property="og:description" content="Support and troubleshooting for Safe Bulk Catalog Changes: email support, common questions, and the verified rollback workflow.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-1200.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="32" height="32"> Safe Bulk Catalog Changes</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#how-it-works">How it works</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="support.html" aria-current="page">Support</a>
+      <a class="btn btn-primary btn-sm" href="mailto:vargadomosmatyas@mail.grokbot.com?subject=Safe%20Bulk%20Catalog%20Changes%20early%20access">Get early access</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap doc">
+  <h1>Support &amp; troubleshooting</h1>
+  <p class="lead">Need help with a bulk job, a dry-run diff or a rollback? Email us and include the details below so we can help quickly.</p>
+
+  <h2>Contact support</h2>
+  <p>Email: <a href="mailto:vargadomosmatyas@mail.grokbot.com?subject=Safe%20Bulk%20Catalog%20Changes%20support">vargadomosmatyas@mail.grokbot.com</a><br>
+  We reply by email, usually within one business day. Growth plan customers receive priority handling.</p>
+  <p>Please include:</p>
+  <ul>
+    <li>Your shop domain (for example, <span class="mono">your-store.myshopify.com</span>).</li>
+    <li>The job name or job ID, and roughly when it ran.</li>
+    <li>What you expected and what happened, plus a screenshot of the diff or rollback report if possible.</li>
+  </ul>
+  <p>Please do not send passwords, API tokens or customer personal data.</p>
+
+  <h2>Rollback workflow</h2>
+  <ol class="steps">
+    <li>Open the job in the App's job history. Jobs can be rolled back while their snapshot is kept (60 days).</li>
+    <li>Click <strong>Roll back</strong>. The App shows which fields will be restored from the snapshot.</li>
+    <li>Confirm the rollback. The App restores the snapshot values.</li>
+    <li>The App re-reads every affected field from Shopify and shows a verified report, for example "Restored 248 / 250; 2 conflicts".</li>
+    <li>Review any conflicts. A conflict means the field was edited after the job ran. The rollback leaves the newer value in place so you can decide whether to change it.</li>
+    <li>Download the CSV change log if you need a record for your team.</li>
+  </ol>
+
+  <h2>Common questions</h2>
+  <details><summary>The dry-run shows fewer changes than I expected.</summary><p>Check the "skipped" rows and their reasons, and review your filters (collection, tag, vendor, SKU prefix or metafield value). If you uploaded a CSV, make sure the match column (SKU, handle or variant ID) matches your catalog exactly.</p></details>
+  <details><summary>Some rows are marked as skipped.</summary><p>Rows are skipped when a change cannot be applied safely, for example when a value is invalid or the product type is excluded from the operation. The skip reason is shown next to each row in the diff.</p></details>
+  <details><summary>The write report shows mismatches.</summary><p>A mismatch means the value read back from Shopify after the write did not match the intended value. Open the report to see the affected rows, then re-run the check or contact support with the job ID.</p></details>
+  <details><summary>I cannot apply a job a second time.</summary><p>This is intentional. A job cannot be applied twice, which prevents doubled discounts. Create a new job if you need to make another change.</p></details>
+  <details><summary>The rollback reports conflicts.</summary><p>Conflicts are fields that someone changed after the bulk job. They are listed so you can review them. The rollback does not overwrite them silently.</p></details>
+  <details><summary>Can I roll back a job older than 60 days?</summary><p>No. Snapshots are kept for 60 days and then deleted automatically. If you exported the CSV change log, it still shows the before and after values.</p></details>
+  <details><summary>A scheduled job did not run as expected.</summary><p>Check the job's schedule and the email run report, which includes failures. If the report is missing, check your spam folder and the report email address in the App settings.</p></details>
+  <details><summary>How do I cancel my plan?</summary><p>You can cancel or change your plan from your Shopify admin under app billing. Uninstalling the App also ends the subscription.</p></details>
+
+  <h2>Policies</h2>
+  <p>See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>&copy; 2026 DigitalShelf Labs, Budapest, Hungary. Not affiliated with Shopify Inc.</div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="support.html">Support</a>
+      <a href="mailto:vargadomosmatyas@mail.grokbot.com">vargadomosmatyas@mail.grokbot.com</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

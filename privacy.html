@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Safe Bulk Catalog Changes</title>
+  <meta name="description" content="Privacy Policy for Safe Bulk Catalog Changes by DigitalShelf Labs: what catalog data and snapshots are stored, 60-day retention, and Shopify privacy webhooks.">
+  <meta property="og:title" content="Privacy Policy | Safe Bulk Catalog Changes">
+  <meta property="og:description" content="Privacy Policy for Safe Bulk Catalog Changes by DigitalShelf Labs: what catalog data and snapshots are stored, 60-day retention, and Shopify privacy webhooks.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-1200.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="32" height="32"> Safe Bulk Catalog Changes</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#how-it-works">How it works</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="support.html">Support</a>
+      <a class="btn btn-primary btn-sm" href="mailto:vargadomosmatyas@mail.grokbot.com?subject=Safe%20Bulk%20Catalog%20Changes%20early%20access">Get early access</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap doc">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 27 December 2026</p>
+  <p>This Privacy Policy explains how <strong>DigitalShelf Labs</strong> ("we", "us") handles data when a Shopify merchant installs and uses the <strong>Safe Bulk Catalog Changes</strong> app (the "App"). DigitalShelf Labs is based in Budapest, Hungary.</p>
+
+  <h2>1. Who we are</h2>
+  <p>DigitalShelf Labs is the developer and data controller for the App data described below, except where we process data on behalf of the merchant, in which case the merchant is the controller and we act as a processor. Contact: <a href="mailto:vargadomosmatyas@mail.grokbot.com">vargadomosmatyas@mail.grokbot.com</a>.</p>
+
+  <h2>2. Data we access and store</h2>
+  <p>The App is admin-only and works with catalog data. It does not request access to customer or order data.</p>
+  <ul>
+    <li><strong>Shop information:</strong> the shop domain, the plan selected, installation status and app settings.</li>
+    <li><strong>Catalog metadata:</strong> product and variant identifiers, handles, titles, SKUs, barcodes, prices, compare-at prices, cost, tags, vendor, product status, and product and variant metafields that a bulk job reads or changes.</li>
+    <li><strong>Snapshots:</strong> the previous values of every field affected by an applied job, so the job can be verified and rolled back.</li>
+    <li><strong>Job records:</strong> job settings, dry-run results, verification results, rollback results, conflict reports and change logs.</li>
+    <li><strong>Uploaded files:</strong> CSV files a merchant uploads to select products for a job.</li>
+    <li><strong>Staff contact for reports:</strong> the email address the merchant chooses to receive run reports.</li>
+    <li><strong>Support messages:</strong> the content of emails you send to our support address.</li>
+  </ul>
+
+  <h2>3. How we use data</h2>
+  <ul>
+    <li>To show the before/after dry-run diff before any change is written.</li>
+    <li>To apply bulk changes the merchant approves, and to verify them by re-reading the records.</li>
+    <li>To restore snapshots during rollback and report restored fields and conflicts.</li>
+    <li>To run scheduled jobs and send run reports.</li>
+    <li>To provide support, keep the App secure, and meet legal obligations.</li>
+  </ul>
+  <p>We do not sell catalog data, use it for advertising, or use it to train machine-learning models.</p>
+
+  <h2>4. Legal bases (GDPR)</h2>
+  <p>For merchants in the European Economic Area and the United Kingdom, we process data to perform our contract with the merchant (providing the App), for our legitimate interests in operating and securing the App, and to comply with legal obligations.</p>
+
+  <h2>5. Retention</h2>
+  <ul>
+    <li>Snapshots, job records and change logs are kept for <strong>60 days</strong> and then deleted automatically.</li>
+    <li>Uploaded CSV files are deleted once the related job has been processed, and in any case within 60 days.</li>
+    <li>Shop information and settings are kept while the App is installed.</li>
+    <li>When the App is uninstalled, stored shop data is deleted after we receive Shopify's <code>shop/redact</code> request, which Shopify sends 48 hours after uninstall.</li>
+    <li>Support emails are kept for up to 12 months after the last message, unless a longer period is required by law.</li>
+  </ul>
+
+  <h2>6. Shopify privacy webhooks</h2>
+  <p>The App implements Shopify's mandatory compliance webhooks:</p>
+  <ul>
+    <li><strong><code>customers/data_request</code>:</strong> the App does not store customer personal data. We confirm the request and respond that no customer data is held.</li>
+    <li><strong><code>customers/redact</code>:</strong> the App does not store customer personal data, so there is nothing to delete; we acknowledge the request.</li>
+    <li><strong><code>shop/redact</code>:</strong> we delete the shop's stored data, including snapshots, job records, change logs, uploaded files and settings.</li>
+  </ul>
+  <p>Every webhook request is checked for a valid Shopify HMAC signature before it is processed.</p>
+
+  <h2>7. Sharing and subprocessors</h2>
+  <p>We share data only with service providers that help us run the App, such as hosting, database and email delivery providers, and only as needed to provide the service. Shopify processes billing and platform data under its own terms. We may disclose data if required by law.</p>
+
+  <h2>8. International transfers</h2>
+  <p>Our service providers may store or process data outside your country, including outside the European Economic Area. Where required, transfers are protected by appropriate safeguards such as the European Commission's Standard Contractual Clauses.</p>
+
+  <h2>9. Security</h2>
+  <p>We use encrypted connections (HTTPS), restrict access to stored data to what is needed to operate the App, and verify webhook authenticity. No system is completely secure, but we work to protect data against unauthorized access, loss or alteration.</p>
+
+  <h2>10. Your rights</h2>
+  <p>Depending on where you live, you may have the right to access, correct, delete, restrict or object to the processing of personal data, and to data portability. Merchants can also request deletion of their shop data by uninstalling the App or by contacting us. You may lodge a complaint with your local data protection authority.</p>
+
+  <h2>11. Changes</h2>
+  <p>We may update this policy. The "Last updated" date above shows the latest version.</p>
+
+  <h2>12. Contact</h2>
+  <p>DigitalShelf Labs, Budapest, Hungary<br><a href="mailto:vargadomosmatyas@mail.grokbot.com">vargadomosmatyas@mail.grokbot.com</a></p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>&copy; 2026 DigitalShelf Labs, Budapest, Hungary. Not affiliated with Shopify Inc.</div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="support.html">Support</a>
+      <a href="mailto:vargadomosmatyas@mail.grokbot.com">vargadomosmatyas@mail.grokbot.com</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
