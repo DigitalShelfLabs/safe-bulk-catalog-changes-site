@@ -30,7 +30,7 @@ Bulk edits are easy to start and hard to undo. Safe Bulk Catalog Changes is an a
 
 **Preview first, always.** Every job begins with a row-level before/after dry-run. You see the current value, the new value, and which rows will change, stay the same or be skipped, with the reason. Nothing is written until you click Apply.
 
-**Snapshot before writing.** Before a job writes, the app stores the previous value of every affected field. Snapshots are kept for 60 days.
+**Snapshot before writing.** Before a job writes, the app stores the previous value of every affected field. Snapshots are kept for 30 days on Starter and 60 days on Growth.
 
 **Verified writes.** When a job finishes, the app re-reads the affected records from Shopify and compares them with the intended values. If something did not change as planned, the report says so.
 
@@ -41,16 +41,16 @@ Bulk edits are easy to start and hard to undo. Safe Bulk Catalog Changes is an a
 **What you can edit**
 
 - Price, compare-at price, cost, SKU, barcode, tags, vendor and product status
-- Product metafields and variant metafields (text, number, list, boolean, date)
+- Variant metafields in the custom namespace (text, number, list of text, boolean, date)
 
 **How you select products**
 
-- Filters: collection, tag, vendor, SKU prefix or metafield value
-- CSV upload matched by SKU, handle or variant ID
+- Filters: collection, tag, vendor, SKU prefix or variant metafield value
+- CSV list matched by SKU, handle or variant ID
 
 **Operations:** set, increase or decrease by amount or percent, append or remove tags, find and replace, clear.
 
-**Scheduling:** schedule one-off future jobs and sale start/end pairs, and receive an email run report after each run, including failures.
+**Scheduling:** schedule one-off future jobs on either plan and sale start/end pairs on Growth, and check each job's status in the app.
 
 **Records:** export a CSV change log for every job.
 
@@ -60,19 +60,21 @@ The app never creates or deletes variants, and it does not touch your theme, sto
 
 **Starter: $29/month, 14-day free trial**
 
+- Up to 500 variants per job
 - Mandatory before/after dry-run diff
-- Snapshots kept for 60 days
+- Snapshots kept for 30 days
 - Verified writes and verified rollback with conflict reporting
 - Prices, compare-at price, cost, SKU, barcode, tags, vendor, status
-- Product and variant metafields
+- Variant metafields (custom namespace)
+- Scheduled one-off jobs
 
 **Growth: $79/month, 14-day free trial**
 
 - Everything in Starter
-- Scheduled jobs and sale start/end pairs
-- Email run reports after every run
+- Unlimited variants per job
+- Snapshots kept for 60 days
+- Scheduled sale start/end pairs
 - CSV change log export per job
-- Priority email support
 
 ## Search keywords
 
@@ -83,11 +85,11 @@ bulk edit, bulk price editor, undo bulk edit, rollback, price change preview, dr
 | # | Screen | Headline overlay | What it shows |
 |---|---|---|---|
 | 1 | Dry-run diff | See every change before it happens | Before/after table for a "-20% summer sale" job with "Will change", "Unchanged" and "Skipped" counts and the Apply button not yet clicked. |
-| 2 | Job setup | Pick products by filter or CSV | Filters for collection, tag, vendor and SKU prefix, plus the CSV upload option and the operation selector (decrease by %). |
+| 2 | Job setup | Pick products by filter or CSV | Filters for collection, tag, vendor and SKU prefix, plus the CSV list option and the operation selector (decrease by %). |
 | 3 | Verified write report | Know the write really happened | Post-job report with matched and mismatched counts after re-reading records from Shopify. |
 | 4 | Verified rollback report | A rollback that proves it worked | "Restored 248 / 250; 2 conflicts" with the conflict rows marked "edited later". |
-| 5 | Scheduling | Plan sales ahead of time | Sale start/end pair scheduled, with the email run report setting. |
-| 6 | Job history and change log | 60 days of snapshots | Job history list with rollback availability and CSV change log download. |
+| 5 | Scheduling | Plan sales ahead of time | Sale start/end pair scheduled on the Growth plan. |
+| 6 | Job history and change log | Snapshots kept for rollback | Job history list with rollback availability and CSV change log download. |
 
 Use sample catalog data only. Do not show real merchant names, customer data or personal information.
 

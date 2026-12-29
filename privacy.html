@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy | Safe Bulk Catalog Changes</title>
-  <meta name="description" content="Privacy Policy for Safe Bulk Catalog Changes by DigitalShelf Labs: what catalog data and snapshots are stored, 60-day retention, and Shopify privacy webhooks.">
+  <meta name="description" content="Privacy Policy for Safe Bulk Catalog Changes by DigitalShelf Labs: what catalog data and snapshots are stored, snapshot retention, and Shopify privacy webhooks.">
   <meta property="og:title" content="Privacy Policy | Safe Bulk Catalog Changes">
-  <meta property="og:description" content="Privacy Policy for Safe Bulk Catalog Changes by DigitalShelf Labs: what catalog data and snapshots are stored, 60-day retention, and Shopify privacy webhooks.">
+  <meta property="og:description" content="Privacy Policy for Safe Bulk Catalog Changes by DigitalShelf Labs: what catalog data and snapshots are stored, snapshot retention, and Shopify privacy webhooks.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0b1220">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -28,7 +28,7 @@
 </header>
 <main id="main" class="wrap doc">
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 27 December 2026</p>
+  <p class="updated">Last updated: 29 December 2026</p>
   <p>This Privacy Policy explains how <strong>DigitalShelf Labs</strong> ("we", "us") handles data when a Shopify merchant installs and uses the <strong>Safe Bulk Catalog Changes</strong> app (the "App"). DigitalShelf Labs is based in Budapest, Hungary.</p>
 
   <h2>1. Who we are</h2>
@@ -38,11 +38,10 @@
   <p>The App is admin-only and works with catalog data. It does not request access to customer or order data.</p>
   <ul>
     <li><strong>Shop information:</strong> the shop domain, the plan selected, installation status and app settings.</li>
-    <li><strong>Catalog metadata:</strong> product and variant identifiers, handles, titles, SKUs, barcodes, prices, compare-at prices, cost, tags, vendor, product status, and product and variant metafields that a bulk job reads or changes.</li>
+    <li><strong>Catalog metadata:</strong> product and variant identifiers, handles, titles, SKUs, barcodes, prices, compare-at prices, cost, tags, vendor, product status, and product and variant metafields that the App reads. Bulk jobs can change variant metafields in the custom namespace.</li>
     <li><strong>Snapshots:</strong> the previous values of every field affected by an applied job, so the job can be verified and rolled back.</li>
     <li><strong>Job records:</strong> job settings, dry-run results, verification results, rollback results, conflict reports and change logs.</li>
-    <li><strong>Uploaded files:</strong> CSV files a merchant uploads to select products for a job.</li>
-    <li><strong>Staff contact for reports:</strong> the email address the merchant chooses to receive run reports.</li>
+    <li><strong>CSV lists:</strong> CSV content a merchant pastes to select products for a job, stored with the job.</li>
     <li><strong>Support messages:</strong> the content of emails you send to our support address.</li>
   </ul>
 
@@ -51,7 +50,7 @@
     <li>To show the before/after dry-run diff before any change is written.</li>
     <li>To apply bulk changes the merchant approves, and to verify them by re-reading the records.</li>
     <li>To restore snapshots during rollback and report restored fields and conflicts.</li>
-    <li>To run scheduled jobs and send run reports.</li>
+    <li>To run scheduled jobs and record their results.</li>
     <li>To provide support, keep the App secure, and meet legal obligations.</li>
   </ul>
   <p>We do not sell catalog data, use it for advertising, or use it to train machine-learning models.</p>
@@ -61,10 +60,10 @@
 
   <h2>5. Retention</h2>
   <ul>
-    <li>Snapshots, job records and change logs are kept for <strong>60 days</strong> and then deleted automatically.</li>
-    <li>Uploaded CSV files are deleted once the related job has been processed, and in any case within 60 days.</li>
+    <li>Snapshots are kept for <strong>30 days</strong> on Starter and <strong>60 days</strong> on Growth and then deleted automatically. Job records and change logs are deleted when the App is uninstalled or when we receive Shopify's <code>shop/redact</code> request.</li>
+    <li>Pasted CSV content is kept with its job and deleted with the job when the App is uninstalled or when we receive Shopify's <code>shop/redact</code> request.</li>
     <li>Shop information and settings are kept while the App is installed.</li>
-    <li>When the App is uninstalled, stored shop data is deleted after we receive Shopify's <code>shop/redact</code> request, which Shopify sends 48 hours after uninstall.</li>
+    <li>When the App is uninstalled, stored shop data is deleted when we receive Shopify's uninstall notification, or at the latest when we receive Shopify's <code>shop/redact</code> request, which Shopify sends 48 hours after uninstall.</li>
     <li>Support emails are kept for up to 12 months after the last message, unless a longer period is required by law.</li>
   </ul>
 
@@ -73,7 +72,7 @@
   <ul>
     <li><strong><code>customers/data_request</code>:</strong> the App does not store customer personal data. We confirm the request and respond that no customer data is held.</li>
     <li><strong><code>customers/redact</code>:</strong> the App does not store customer personal data, so there is nothing to delete; we acknowledge the request.</li>
-    <li><strong><code>shop/redact</code>:</strong> we delete the shop's stored data, including snapshots, job records, change logs, uploaded files and settings.</li>
+    <li><strong><code>shop/redact</code>:</strong> we delete the shop's stored data, including snapshots, job records, change logs, pasted CSV content and settings.</li>
   </ul>
   <p>Every webhook request is checked for a valid Shopify HMAC signature before it is processed.</p>
 

@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Safe Bulk Catalog Changes | Preview every Shopify bulk edit, verify every rollback</title>
-  <meta name="description" content="Bulk edit Shopify prices, metafields, tags and SKUs with a mandatory before/after dry-run, a stored snapshot, verified writes and verified rollback. 14-day free trial.">
+  <meta name="description" content="Bulk edit Shopify prices, variant metafields, tags and SKUs with a mandatory before/after dry-run, a stored snapshot, verified writes and verified rollback. 14-day free trial.">
   <meta property="og:title" content="Safe Bulk Catalog Changes | Preview every Shopify bulk edit, verify every rollback">
-  <meta property="og:description" content="Bulk edit Shopify prices, metafields, tags and SKUs with a mandatory before/after dry-run, a stored snapshot, verified writes and verified rollback. 14-day free trial.">
+  <meta property="og:description" content="Bulk edit Shopify prices, variant metafields, tags and SKUs with a mandatory before/after dry-run, a stored snapshot, verified writes and verified rollback. 14-day free trial.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0b1220">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -31,8 +31,8 @@
     <div class="wrap hero-grid">
       <div>
         <p class="eyebrow">Shopify bulk editing with verified rollback</p>
-        <h1>Bulk edits you can trust: see exactly what will change, and undo it completely.</h1>
-        <p class="lead">Safe Bulk Catalog Changes is an admin-only Shopify app for bulk edits to prices, compare-at prices, metafields, tags and SKUs. Every job starts with a mandatory before/after dry-run. Every write is re-read and checked. Every rollback is verified and reports conflicts.</p>
+        <h1>Bulk edits you can trust: see exactly what will change, and roll it back.</h1>
+        <p class="lead">Safe Bulk Catalog Changes is an admin-only Shopify app for bulk edits to prices, compare-at prices, variant metafields, tags and SKUs. Every job starts with a mandatory before/after dry-run. Every write is re-read and checked. Every rollback is verified and reports conflicts.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="support.html">Get early access</a>
           <a class="btn btn-outline" href="#preview">See the dry-run diff</a>
@@ -52,7 +52,7 @@
               <tr><td class="mono">TEE-BLK-L</td><td>Price</td><td class="mono before">$24.00</td><td class="mono after">$19.20</td><td>Will change</td></tr>
               <tr><td class="mono">HOOD-GRY-M</td><td>Compare-at</td><td class="mono muted">&mdash;</td><td class="mono after">$59.00</td><td>Will change</td></tr>
               <tr><td class="mono">CAP-NVY-OS</td><td>Price</td><td class="mono muted">$18.00</td><td class="mono muted">$18.00</td><td class="muted">Unchanged</td></tr>
-              <tr><td class="mono">MUG-WHT-01</td><td>Price</td><td class="mono muted">$12.00</td><td class="mono muted">&mdash;</td><td class="muted">Skipped: gift card</td></tr>
+              <tr><td class="mono">MUG-WHT-01</td><td>Price</td><td class="mono muted">$12.00</td><td class="mono muted">&mdash;</td><td class="muted">Skipped: invalid value</td></tr>
             </tbody>
           </table>
         </div>
@@ -66,10 +66,10 @@
       <h2>Four steps, and nothing happens silently</h2>
       <p class="section-intro">Most bulk edit disasters are not the price change itself. They are the undo. Safe Bulk Catalog Changes is built around checking every step.</p>
       <div class="grid-4">
-        <div class="card"><span class="step-num">1</span><h3>Dry-run diff</h3><p>Every job first produces a row-level before/after table with counts of what will change, stay the same, or be skipped and why. Nothing is written until you click Apply.</p></div>
-        <div class="card"><span class="step-num">2</span><h3>Snapshot</h3><p>Before writing, the app stores the previous value of every affected field, so there is always a known-good state to return to.</p></div>
+        <div class="card"><span class="step-num">1</span><h3>Dry-run diff</h3><p>Every job first produces a row-level before/after table with counts of what will change, stay the same, or be skipped and why. Nothing is written until you click Apply, or until a scheduled job reaches the time you set.</p></div>
+        <div class="card"><span class="step-num">2</span><h3>Snapshot</h3><p>Before writing, the app stores the previous value of every affected field, so there is a known-good state to return to during your plan's retention period.</p></div>
         <div class="card"><span class="step-num">3</span><h3>Verified write</h3><p>After the job, the app re-reads the affected products and variants and compares them with the intended values. Mismatches are reported instead of a blanket "success".</p></div>
-        <div class="card"><span class="step-num">4</span><h3>Verified rollback</h3><p>Rollback restores the snapshot, re-reads the records, and reports "restored X of Y, Z conflicts" so you know exactly what came back.</p></div>
+        <div class="card"><span class="step-num">4</span><h3>Verified rollback</h3><p>Rollback restores the snapshot, re-reads the records, and reports "restored X / Y; Z conflicts" so you know exactly what came back.</p></div>
       </div>
     </div>
   </section>
@@ -77,13 +77,13 @@
   <section id="rollback">
     <div class="wrap guarantee">
       <div>
-        <p class="eyebrow">Verified rollback guarantee</p>
+        <p class="eyebrow">Verified rollback</p>
         <h2>A rollback that proves it worked</h2>
         <p class="section-intro">When you roll back a job, Safe Bulk Catalog Changes does not just send the old values and hope. It restores the snapshot, reads every affected field back from Shopify, and shows you the result.</p>
         <ul class="check-list">
           <li><strong>Restored count:</strong> you see how many fields were restored out of how many were changed.</li>
           <li><strong>Conflicts are shown, not overwritten:</strong> if someone edited a field after the job ran, the rollback flags it instead of silently replacing the newer value.</li>
-          <li><strong>60-day snapshots:</strong> previous values are kept for 60 days, so you can roll back well after a sale ends.</li>
+          <li><strong>30- or 60-day snapshots:</strong> previous values are kept for 30 days on Starter and 60 days on Growth, so you can roll back during that time.</li>
           <li><strong>Change log export:</strong> download a CSV change log for every job.</li>
         </ul>
       </div>
@@ -109,10 +109,10 @@
       <h2>Built for catalogs with hundreds to tens of thousands of SKUs</h2>
       <p class="section-intro">For merchants, operations staff and agencies running sales, supplier price updates and catalog clean-ups.</p>
       <div class="grid-3">
-        <div class="card"><h3>Prices, metafields, tags and SKUs</h3><p>Edit price, compare-at price, cost, SKU, barcode, tags, vendor and status, plus product and variant metafields (text, number, list, boolean, date).</p></div>
-        <div class="card"><h3>Filters or CSV upload</h3><p>Select products by collection, tag, vendor, SKU prefix or metafield value, or upload a CSV matched by SKU, handle or variant ID.</p></div>
+        <div class="card"><h3>Prices, metafields, tags and SKUs</h3><p>Edit price, compare-at price, cost, SKU, barcode, tags, vendor and status, plus variant metafields in the custom namespace (text, number, list of text, boolean, date). The app does not change inventory quantities.</p></div>
+        <div class="card"><h3>Filters or CSV list</h3><p>Select products by collection, tag, vendor, SKU prefix or variant metafield value, or paste a CSV matched by SKU, handle or variant ID.</p></div>
         <div class="card"><h3>No doubled discounts</h3><p>Percentage and amount changes are computed from the snapshot, and a job cannot be applied twice, so re-running never stacks a discount.</p></div>
-        <div class="card"><h3>Scheduled jobs</h3><p>Schedule one-off future jobs and sale start/end pairs, and get an email run report after each run, including failures.</p></div>
+        <div class="card"><h3>Scheduled jobs</h3><p>Schedule one-off future jobs on either plan, or sale start/end pairs on Growth. Check each job's status and verification results in the app.</p></div>
         <div class="card"><h3>Safe operations</h3><p>Set, increase or decrease by amount or percent, append or remove tags, find and replace, or clear a value. The app never creates or deletes variants.</p></div>
         <div class="card"><h3>Admin-only</h3><p>Works entirely inside the Shopify admin through the Admin API. It does not touch your theme, storefront or checkout.</p></div>
       </div>
@@ -129,11 +129,13 @@
           <div class="price">$29<span>/month</span></div>
           <p class="muted">For stores running regular sales and price updates.</p>
           <ul class="check-list">
+            <li>Up to 500 variants per job</li>
             <li>Mandatory before/after dry-run diff</li>
-            <li>Snapshots with 60-day retention</li>
+            <li>Snapshots with 30-day retention</li>
             <li>Verified writes and verified rollback</li>
             <li>Prices, compare-at, cost, SKU, barcode, tags, vendor, status</li>
-            <li>Product and variant metafields</li>
+            <li>Variant metafields (custom namespace)</li>
+            <li>Scheduled one-off jobs</li>
             <li>14-day free trial</li>
           </ul>
           <a class="btn btn-outline" href="support.html">Get early access</a>
@@ -145,10 +147,10 @@
           <p class="muted">For larger catalogs, scheduled sales and agencies.</p>
           <ul class="check-list">
             <li>Everything in Starter</li>
-            <li>Scheduled jobs and sale start/end pairs</li>
-            <li>Email run reports after every run</li>
+            <li>Unlimited variants per job</li>
+            <li>Snapshots with 60-day retention</li>
+            <li>Scheduled sale start/end pairs</li>
             <li>CSV change log export per job</li>
-            <li>Priority email support</li>
             <li>14-day free trial</li>
           </ul>
           <a class="btn btn-primary" href="support.html">Get early access</a>
@@ -160,10 +162,10 @@
   <section class="section-alt" id="faq">
     <div class="wrap">
       <h2>Frequently asked questions</h2>
-      <details><summary>Does the dry-run change anything in my store?</summary><p>No. The dry-run only reads your catalog and builds the before/after table. Nothing is written until you review the diff and click Apply.</p></details>
+      <details><summary>Does the dry-run change anything in my store?</summary><p>No. The dry-run only reads your catalog and builds the before/after table. Nothing is written until you review the diff and click Apply, or schedule the previewed job for later.</p></details>
       <details><summary>What does "verified" mean?</summary><p>After a write or a rollback, the app re-reads the affected products and variants from Shopify and compares them with the expected values. You get a report of matches, mismatches and conflicts instead of a generic success message.</p></details>
       <details><summary>What happens if someone edited a product after my bulk job?</summary><p>The rollback treats that field as a conflict. It shows you the conflict and does not silently overwrite the newer value, so you can decide what to do.</p></details>
-      <details><summary>How long are snapshots kept?</summary><p>Snapshots of previous values are kept for 60 days and then deleted automatically.</p></details>
+      <details><summary>How long are snapshots kept?</summary><p>Snapshots of previous values are kept for 30 days on Starter and 60 days on Growth, and then deleted automatically.</p></details>
       <details><summary>Can a sale discount be applied twice by accident?</summary><p>No. Percentage and amount changes are calculated from the snapshot, and a job cannot be applied twice.</p></details>
       <details><summary>Does the app change my theme or storefront?</summary><p>No. It is admin-only and uses the Shopify Admin API. It does not add storefront code, edit themes or change checkout.</p></details>
       <details><summary>Does the app read customer or order data?</summary><p>No. It works with catalog data such as products, variants, prices, metafields, tags and SKUs. See the <a href="privacy.html">Privacy Policy</a> for details.</p></details>

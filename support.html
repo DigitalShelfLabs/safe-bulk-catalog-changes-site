@@ -32,7 +32,7 @@
 
   <h2>Contact support</h2>
   <p>Email: <a href="mailto:vargadomosmatyas@mail.grokbot.com?subject=Safe%20Bulk%20Catalog%20Changes%20support">vargadomosmatyas@mail.grokbot.com</a><br>
-  We reply by email, usually within one business day. Growth plan customers receive priority handling.</p>
+  We reply by email, usually within one business day.</p>
   <p>Please include:</p>
   <ul>
     <li>Your shop domain (for example, <span class="mono">your-store.myshopify.com</span>).</li>
@@ -43,22 +43,21 @@
 
   <h2>Rollback workflow</h2>
   <ol class="steps">
-    <li>Open the job in the App's job history. Jobs can be rolled back while their snapshot is kept (60 days).</li>
-    <li>Click <strong>Roll back</strong>. The App shows which fields will be restored from the snapshot.</li>
-    <li>Confirm the rollback. The App restores the snapshot values.</li>
+    <li>Open the job in the App's job history. Jobs can be rolled back while their snapshot is kept (30 days on Starter, 60 days on Growth).</li>
+    <li>Click <strong>Verified rollback</strong>. The App restores the snapshot values, leaving fields edited after the job unchanged unless you selected <strong>Force overwrite conflicts</strong>.</li>
     <li>The App re-reads every affected field from Shopify and shows a verified report, for example "Restored 248 / 250; 2 conflicts".</li>
     <li>Review any conflicts. A conflict means the field was edited after the job ran. The rollback leaves the newer value in place so you can decide whether to change it.</li>
     <li>Download the CSV change log if you need a record for your team.</li>
   </ol>
 
   <h2>Common questions</h2>
-  <details><summary>The dry-run shows fewer changes than I expected.</summary><p>Check the "skipped" rows and their reasons, and review your filters (collection, tag, vendor, SKU prefix or metafield value). If you uploaded a CSV, make sure the match column (SKU, handle or variant ID) matches your catalog exactly.</p></details>
-  <details><summary>Some rows are marked as skipped.</summary><p>Rows are skipped when a change cannot be applied safely, for example when a value is invalid or the product type is excluded from the operation. The skip reason is shown next to each row in the diff.</p></details>
-  <details><summary>The write report shows mismatches.</summary><p>A mismatch means the value read back from Shopify after the write did not match the intended value. Open the report to see the affected rows, then re-run the check or contact support with the job ID.</p></details>
+  <details><summary>The dry-run shows fewer changes than I expected.</summary><p>Check the "skipped" rows and their reasons, and review your filters (collection, tag, vendor, SKU prefix or variant metafield value). If you pasted a CSV, make sure the match column (SKU, handle or variant ID) matches your catalog exactly.</p></details>
+  <details><summary>Some rows are marked as skipped.</summary><p>Rows are skipped when a change cannot be applied safely, for example when a value is invalid, a CSV identifier does not match, or the operation is not supported for the field. The skip reason is shown next to each row in the diff.</p></details>
+  <details><summary>The write report shows mismatches.</summary><p>A mismatch means the value read back from Shopify after the write did not match the intended value. Open the job and download its CSV change log, then contact support with the job ID if you need help.</p></details>
   <details><summary>I cannot apply a job a second time.</summary><p>This is intentional. A job cannot be applied twice, which prevents doubled discounts. Create a new job if you need to make another change.</p></details>
   <details><summary>The rollback reports conflicts.</summary><p>Conflicts are fields that someone changed after the bulk job. They are listed so you can review them. The rollback does not overwrite them silently.</p></details>
-  <details><summary>Can I roll back a job older than 60 days?</summary><p>No. Snapshots are kept for 60 days and then deleted automatically. If you exported the CSV change log, it still shows the before and after values.</p></details>
-  <details><summary>A scheduled job did not run as expected.</summary><p>Check the job's schedule and the email run report, which includes failures. If the report is missing, check your spam folder and the report email address in the App settings.</p></details>
+  <details><summary>Can I roll back a job after its snapshot expires?</summary><p>No. Snapshots are kept for 30 days on Starter and 60 days on Growth and then deleted automatically. If you exported the CSV change log, it still shows the before and after values.</p></details>
+  <details><summary>A scheduled job did not run as expected.</summary><p>Open the job in the App and check its schedule and status. If you need help, contact support with the job ID.</p></details>
   <details><summary>How do I cancel my plan?</summary><p>You can cancel or change your plan from your Shopify admin under app billing. Uninstalling the App also ends the subscription.</p></details>
 
   <h2>Policies</h2>

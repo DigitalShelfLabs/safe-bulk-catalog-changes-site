@@ -28,11 +28,11 @@
 </header>
 <main id="main" class="wrap doc">
   <h1>Terms of Service</h1>
-  <p class="updated">Last updated: 27 December 2026</p>
+  <p class="updated">Last updated: 29 December 2026</p>
   <p>These Terms of Service ("Terms") govern the use of the <strong>Safe Bulk Catalog Changes</strong> Shopify app (the "App"), provided by <strong>DigitalShelf Labs</strong>, Budapest, Hungary ("we", "us"). By installing or using the App, the merchant ("you") agrees to these Terms.</p>
 
   <h2>1. The service</h2>
-  <p>The App lets merchants prepare, review, apply, verify and roll back bulk changes to catalog data such as prices, compare-at prices, cost, SKUs, barcodes, tags, vendor, product status, and product and variant metafields. Every job produces a before/after dry-run diff before anything is written. The App is admin-only and does not modify themes, storefronts or checkout.</p>
+  <p>The App lets merchants prepare, review, apply, verify and roll back bulk changes to catalog data such as prices, compare-at prices, cost, SKUs, barcodes, tags, vendor, product status, and variant metafields in the custom namespace. Every job produces a before/after dry-run diff before anything is written. The App is admin-only and does not modify themes, storefronts or checkout.</p>
 
   <h2>2. Your responsibilities</h2>
   <ul>
@@ -44,14 +44,14 @@
 
   <h2>3. Plans, trial and billing</h2>
   <ul>
-    <li><strong>Starter:</strong> $29 per month.</li>
-    <li><strong>Growth:</strong> $79 per month.</li>
+    <li><strong>Starter:</strong> $29 per month, up to 500 variants per job, 30-day snapshots.</li>
+    <li><strong>Growth:</strong> $79 per month, unlimited variants per job, 60-day snapshots, scheduled sale start/end pairs.</li>
     <li>Each plan starts with a 14-day free trial.</li>
   </ul>
   <p>Charges are billed through Shopify's billing system and are subject to Shopify's billing terms. You can change or cancel your plan from your Shopify admin. Unless required by law, fees already paid are non-refundable.</p>
 
   <h2>4. Snapshots and rollback</h2>
-  <p>The App stores snapshots of previous values for 60 days so that applied jobs can be verified and rolled back. After 60 days, snapshots are deleted and rollback for those jobs is no longer available. Rollback restores the values stored in the snapshot and then re-reads the records to confirm the result. If a field was changed after the job ran, the rollback reports it as a conflict and does not silently overwrite the newer value. Rollback cannot restore data that was changed outside the App before the snapshot was taken, or data that Shopify itself has deleted.</p>
+  <p>The App stores snapshots of previous values for 30 days on Starter and 60 days on Growth so that applied jobs can be verified and rolled back. After that period, snapshots are deleted and rollback for those jobs is no longer available. Rollback restores the values stored in the snapshot and then re-reads the records to confirm the result. If a field was changed after the job ran, the rollback reports it as a conflict and does not silently overwrite the newer value. Rollback cannot restore data that was changed outside the App before the snapshot was taken, or data that Shopify itself has deleted.</p>
 
   <h2>5. Availability</h2>
   <p>We aim to keep the App available and reliable, but we do not guarantee uninterrupted or error-free operation. The App depends on Shopify and other third-party services that we do not control. We may update, change or discontinue features, and we will give reasonable notice of material changes where practical.</p>
