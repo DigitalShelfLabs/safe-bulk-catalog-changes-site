@@ -66,7 +66,7 @@
       <h2>Four steps, and nothing happens silently</h2>
       <p class="section-intro">Most bulk edit disasters are not the price change itself. They are the undo. Safe Bulk Catalog Changes is built around checking every step.</p>
       <div class="grid-4">
-        <div class="card"><span class="step-num">1</span><h3>Dry-run diff</h3><p>Every job first produces a row-level before/after table with counts of what will change, stay the same, or be skipped and why. Nothing is written until you click Apply, or until a scheduled job reaches the time you set.</p></div>
+        <div class="card"><span class="step-num">1</span><h3>Dry-run diff</h3><p>Every job first produces a row-level before/after table with counts of what will change, stay the same, or be skipped and why. Nothing is written until you click Apply.</p></div>
         <div class="card"><span class="step-num">2</span><h3>Snapshot</h3><p>Before writing, the app stores the previous value of every affected field, so there is a known-good state to return to during your plan's retention period.</p></div>
         <div class="card"><span class="step-num">3</span><h3>Verified write</h3><p>After the job, the app re-reads the affected products and variants and compares them with the intended values. Mismatches are reported instead of a blanket "success".</p></div>
         <div class="card"><span class="step-num">4</span><h3>Verified rollback</h3><p>Rollback restores the snapshot, re-reads the records, and reports "restored X / Y; Z conflicts" so you know exactly what came back.</p></div>
@@ -112,7 +112,6 @@
         <div class="card"><h3>Prices, metafields, tags and SKUs</h3><p>Edit price, compare-at price, cost, SKU, barcode, tags, vendor and status, plus variant metafields in the custom namespace (text, number, list of text, boolean, date). The app does not change inventory quantities.</p></div>
         <div class="card"><h3>Filters or CSV list</h3><p>Select products by collection, tag, vendor, SKU prefix or variant metafield value, or paste a CSV matched by SKU, handle or variant ID.</p></div>
         <div class="card"><h3>No doubled discounts</h3><p>Percentage and amount changes are computed from the snapshot, and a job cannot be applied twice, so re-running never stacks a discount.</p></div>
-        <div class="card"><h3>Scheduled jobs</h3><p>Schedule one-off future jobs on either plan, or sale start/end pairs on Growth. Check each job's status and verification results in the app.</p></div>
         <div class="card"><h3>Safe operations</h3><p>Set, increase or decrease by amount or percent, append or remove tags, find and replace, or clear a value. The app never creates or deletes variants.</p></div>
         <div class="card"><h3>Admin-only</h3><p>Works entirely inside the Shopify admin through the Admin API. It does not touch your theme, storefront or checkout.</p></div>
       </div>
@@ -135,7 +134,6 @@
             <li>Verified writes and verified rollback</li>
             <li>Prices, compare-at, cost, SKU, barcode, tags, vendor, status</li>
             <li>Variant metafields (custom namespace)</li>
-            <li>Scheduled one-off jobs</li>
             <li>14-day free trial</li>
           </ul>
           <a class="btn btn-outline" href="support.html">Get early access</a>
@@ -144,12 +142,11 @@
           <span class="tag">For teams and agencies</span>
           <h3>Growth</h3>
           <div class="price">$79<span>/month</span></div>
-          <p class="muted">For larger catalogs, scheduled sales and agencies.</p>
+          <p class="muted">For larger catalogs and agencies.</p>
           <ul class="check-list">
             <li>Everything in Starter</li>
             <li>Unlimited variants per job</li>
             <li>Snapshots with 60-day retention</li>
-            <li>Scheduled sale start/end pairs</li>
             <li>CSV change log export per job</li>
             <li>14-day free trial</li>
           </ul>
@@ -162,7 +159,7 @@
   <section class="section-alt" id="faq">
     <div class="wrap">
       <h2>Frequently asked questions</h2>
-      <details><summary>Does the dry-run change anything in my store?</summary><p>No. The dry-run only reads your catalog and builds the before/after table. Nothing is written until you review the diff and click Apply, or schedule the previewed job for later.</p></details>
+      <details><summary>Does the dry-run change anything in my store?</summary><p>No. The dry-run only reads your catalog and builds the before/after table. Nothing is written until you review the diff and click Apply.</p></details>
       <details><summary>What does "verified" mean?</summary><p>After a write or a rollback, the app re-reads the affected products and variants from Shopify and compares them with the expected values. You get a report of matches, mismatches and conflicts instead of a generic success message.</p></details>
       <details><summary>What happens if someone edited a product after my bulk job?</summary><p>The rollback treats that field as a conflict. It shows you the conflict and does not silently overwrite the newer value, so you can decide what to do.</p></details>
       <details><summary>How long are snapshots kept?</summary><p>Snapshots of previous values are kept for 30 days on Starter and 60 days on Growth, and then deleted automatically.</p></details>

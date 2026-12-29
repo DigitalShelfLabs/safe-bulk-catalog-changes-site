@@ -50,8 +50,6 @@ Bulk edits are easy to start and hard to undo. Safe Bulk Catalog Changes is an a
 
 **Operations:** set, increase or decrease by amount or percent, append or remove tags, find and replace, clear.
 
-**Scheduling:** schedule one-off future jobs on either plan and sale start/end pairs on Growth, and check each job's status in the app.
-
 **Records:** export a CSV change log for every job.
 
 The app never creates or deletes variants, and it does not touch your theme, storefront or checkout.
@@ -66,19 +64,17 @@ The app never creates or deletes variants, and it does not touch your theme, sto
 - Verified writes and verified rollback with conflict reporting
 - Prices, compare-at price, cost, SKU, barcode, tags, vendor, status
 - Variant metafields (custom namespace)
-- Scheduled one-off jobs
 
 **Growth: $79/month, 14-day free trial**
 
 - Everything in Starter
 - Unlimited variants per job
 - Snapshots kept for 60 days
-- Scheduled sale start/end pairs
 - CSV change log export per job
 
 ## Search keywords
 
-bulk edit, bulk price editor, undo bulk edit, rollback, price change preview, dry run, bulk metafields, variant metafields, bulk tags, SKU edit, sale scheduler, change history
+bulk edit, bulk price editor, undo bulk edit, rollback, price change preview, dry run, bulk metafields, variant metafields, bulk tags, SKU edit, change history
 
 ## Screenshot storyboard (1600 x 900)
 
@@ -88,8 +84,7 @@ bulk edit, bulk price editor, undo bulk edit, rollback, price change preview, dr
 | 2 | Job setup | Pick products by filter or CSV | Filters for collection, tag, vendor and SKU prefix, plus the CSV list option and the operation selector (decrease by %). |
 | 3 | Verified write report | Know the write really happened | Post-job report with matched and mismatched counts after re-reading records from Shopify. |
 | 4 | Verified rollback report | A rollback that proves it worked | "Restored 248 / 250; 2 conflicts" with the conflict rows marked "edited later". |
-| 5 | Scheduling | Plan sales ahead of time | Sale start/end pair scheduled on the Growth plan. |
-| 6 | Job history and change log | Snapshots kept for rollback | Job history list with rollback availability and CSV change log download. |
+| 5 | Job history and change log | Snapshots kept for rollback | Job history list with rollback availability and CSV change log download. |
 
 Use sample catalog data only. Do not show real merchant names, customer data or personal information.
 
